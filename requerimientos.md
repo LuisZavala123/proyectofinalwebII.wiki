@@ -1,0 +1,14 @@
+- Debe manejar páginas maestras (de la manera que creas más apropiada para tu proyecto).
+- Usar en lo posible frameworks como Bootstrap, para evitar así tener conflictos con estilos.
+- La aplicación deberá simular una SPA(Single Page Application), con el uso de la función load de jQuery.
+- La aplicación deberá validar siempre que haya una sesión válida (a menos que sean páginas públicas, tales como login, recuperación de contraseña, etc).
+- La comunicación del cliente con el servidor deberá ser a través del consumo de servicios web y ajax (preferiblemente el último método que vimos, pero son libres de usar el que gusten).
+- Los datos deberán ser validados tanto en el lado del cliente a través de un plugin de validación que les ayude a evitar programación muy manual para las validaciones (en validaciones muy elaboradas, pueden combinar la validación del plugin con validaciones manuales al confirmar). El plugin puede ser el que vimos en las sesiones o algún otro de su preferencia.
+- Los datos también deberán ser validados en el lado del servidor, es decir, en el servicio web, considerando la gestión de errores adecuada para que el cliente pueda recibir y mostrar el error (la forma más correcta y sencilla sería lanzando una excepción).
+- Todos los métodos web de los servicios deberán verificar que la sesión sea válida (a menos que sea un método público, es decir, que no requiera la existencia de un usuario autenticado, por ejemplo el login).
+- Queda prohibido el uso de los mensajes nativos de javascript como el alert, confirm y prompt, para interactuar con el usuario deben usar elementos como alertas, modales o toast de Bootstrap o algún otro medio que excluya los mensajes nativos.
+- Su aplicación deberá contar con el manejo adecuado de excepciones que permitan al usuario estar enterado cuando existe algún error, además de contar con el manejo de excepciones y sus respectivos mensajes al usuario (prohibido el uso de la función alert de javascript).
+- Todas las operaciones que impliquen eliminación de información deberán siempre tener un mensaje de confirmación.
+- Las tablas deberán quedar fortalecidas en su presentación mediante algún plugin como datatables o alguno similar.
+- Las funcionalidades en el proyecto deberán incluir de manera mínima un requerimiento por integrante, pero debe quedar claro que también se requiere que el sistema tenga un avance que demuestre su funcionalidad, es decir, si se entrega login y catálogos el sistema no muestra beneficio. El login está descartado como requerimiento (debe ir, pero no valdrá para algún integrante en específico).
+- Todos los integrantes deberán saber cómo funciona la aplicación, el flujo y donde quedó cada elemento programado, ya que la revisión será mediante la entrega de la aplicación, pero habrá una revisión online que tendrá mayor peso, y para esto se necesitará que cada integrante responda la pregunta planteada y muestre el código o sección solicitada.
