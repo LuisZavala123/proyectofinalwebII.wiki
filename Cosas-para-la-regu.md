@@ -1,8 +1,8 @@
 - tomar en cuenta que se puede entrar directo al webservice *
 - las validaciones del cliente son con un plugin
 - validaccion de session no esta bien *
-- no deberia cambiar la direccion
-	* usar load
+- no deberia cambiar la direccion *
+	* usar load 
 - fortalecer la tabla*
 - cambiar los fondos de los formularios *
 - datos con json
