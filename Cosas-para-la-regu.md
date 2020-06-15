@@ -3,7 +3,7 @@
 - validaccion de session no esta bien *
 - no deberia cambiar la direccion *
 	* usar load 
-- fortalecer la tabla*
+- fortalecer la tabla *
 - cambiar los fondos de los formularios *
 - datos con json
 	* en las tablas
