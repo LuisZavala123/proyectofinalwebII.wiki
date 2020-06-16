@@ -1,5 +1,5 @@
 - tomar en cuenta que se puede entrar directo al webservice *
-- las validaciones del cliente son con un plugin
+- las validaciones del cliente son con un plugin *
 - validaccion de session no esta bien *
 - no deberia cambiar la direccion *
 	* usar load 
